@@ -32,5 +32,3 @@ Sample Example for the following topics:
 - References to a value can't outlive the value they refer to.
 
 The goal of ownership is to limit the ways you can reference and change data. This limitation will reduce the number of bugs + make your code easier to understand.
-
-
