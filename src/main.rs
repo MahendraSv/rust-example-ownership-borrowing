@@ -2,7 +2,7 @@
 struct Account {
     id: u32,
     balance: i32,
-    holder: String
+    holder: String,
 }
 
 #[derive(Debug)]
@@ -27,7 +27,10 @@ impl Bank {
     }
 
     fn summary(&self) -> Vec<String> {
-        self.accounts.iter().map(|account| account.summary()).collect::<Vec<String>>()
+        self.accounts
+            .iter()
+            .map(|account| account.summary())
+            .collect::<Vec<String>>()
     }
 }
 
@@ -38,7 +41,7 @@ impl Account {
         Account {
             id,
             balance: 0,
-            holder
+            holder,
         }
     }
 
